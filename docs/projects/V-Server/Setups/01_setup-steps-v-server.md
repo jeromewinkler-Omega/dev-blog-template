@@ -106,7 +106,7 @@ type $env:USERPROFILE\.ssh\v-server_id_ed25519.pub | ssh <User>@<server-Ip> "cat
 ```bash
 ssh-copy-id -i ~/.ssh/v-server_id_ed25519.pub <User>@<server-Ip>
 ```
-![store key on server](../../../../static/img/ssh-copy-id-git.png)
+
 
 
 **Login test via key-pair.** her you need to use the private Key, not the `.pub`-file:
